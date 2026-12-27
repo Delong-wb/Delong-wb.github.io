@@ -1,0 +1,35 @@
+/* Local archive. Preserve legible labels at the available resolution. */
+main.product-detail .pd-visual [hidden] {display:none!important}
+.field-feature .field-spread .field-nav .field-media img {filter:none;object-position:center}
+.field-feature .field-spread .field-nav .field-zoom,
+.field-feature .field-spread .field-wax .field-zoom {bottom:auto;top:8px;right:8px}
+.field-feature .field-spread .field-wax .field-media img {object-fit:contain;object-position:center}
+@media(min-width:861px) {
+ .field-feature {container-type:inline-size}
+ .field-feature .field-spread {--gap:clamp(18px,2vw,30px);grid-template-columns:1.47fr 1.29fr .91fr;gap:var(--gap)}
+ .field-feature .field-spread .field-media {height:calc((100cqw - 2 * var(--gap)) / 3.67)}
+}
+@media(max-width:860px) {
+ .field-feature .field-spread {grid-template-columns:1fr 1fr}
+ .field-feature .field-spread :is(.field-nav,.field-wax) .field-media {height:auto;aspect-ratio:1}
+ .field-feature .field-spread :is(.field-nav,.field-wax) .field-zoom {width:21px;height:21px;right:4px;top:4px}
+ .field-feature .field-spread :is(.field-nav,.field-wax) .field-zoom svg {width:13px}
+}
+@media(max-width:610px) {
+ .field-feature figure:is(.field-nav,.field-wax) {grid-template-rows:auto 1fr}
+ .field-feature .field-spread .field-nav .field-zoom {top:2px;right:2px;width:18px;height:18px}
+}
+main.product-detail .bag-pair > .bag-row {margin:0 0 15px;border-top:0;border-bottom:1px solid var(--line)}
+main .stock-view:has(img[src$="1105a.jpg"]) {background:#f5f5f7}
+main .stock-view img[src$="1105a.jpg"] {max-width:246px;max-height:172px;margin:auto}
+main .stock-view[data-material="hi-wax-4202e"] img {object-position:50% 0}
+main .stock-view[data-material="sipernat-622s"] img {object-position:center}
+main .photo-sources {overflow-wrap:anywhere;border-top:1px solid var(--line);margin-top:28px}
+main .photo-sources summary {padding:17px 0;cursor:pointer;color:#34495c;font-size:14px;font-weight:500}
+main .photo-sources p {font-size:13px;line-height:1.65;color:#475d6c;max-width:840px;padding:0 0 11px}
+main .photo-sources p:has(a) {border-top:1px solid var(--line);padding:12px 0}
+main .photo-sources p a {text-underline-offset:3px;color:#185384}
+main .photo-sources p a[href*="creativecommons.org"] {white-space:nowrap}
+main .photo-sources p:last-child {font-size:12px;margin-top:6px}
+main #image-credits {scroll-margin-top:130px}
+.home .legal {flex-wrap:wrap}

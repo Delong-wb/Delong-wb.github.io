@@ -1,0 +1,92 @@
+/* Shared controls for both individual products and grade comparison tables. */
+.product-detail .sheet-tools {
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 14px;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:16px;
+}
+.product-detail .sheet-tools #material-spec {margin:0}
+.product-detail .sheet-print {
+  background:none;
+  border:0;
+  color:var(--link-ink);
+  font:inherit;
+  font-size:.875rem;
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  cursor:pointer;
+  padding:0;
+  white-space:nowrap;
+}
+.product-detail .sheet-print:hover {text-decoration:underline;text-underline-offset:4px}
+.product-detail .sheet-print:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+
+@media print {
+  @page {size:A4 portrait;margin:17mm}
+  html,body {margin:0!important;padding:0!important;background:white!important}
+  body > :not(main.product-detail),
+  .product-detail :is(.pd-crumbs,.series-visual,.pd-visual,.pd-summary,.pd-actions,.sheet-print,.pd-selection,.pd-inquiry),
+  .product-detail .pd-columns > :not(#sources) {display:none!important}
+  main.product-detail, .product-detail :is(.wrap,.pd-mast,.pd-hero,.pd-section,.sheet-tools,.table-scroll,.pd-list,.pd-list li) {
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    background:white!important;
+    overflow:visible!important;
+  }
+  .product-detail::before {
+    content:"德尔隆化工　/　产品参考资料";
+    display:block;
+    padding-bottom:3mm;
+    margin-bottom:5mm;
+    font-weight:600;
+    font-size:12pt;
+    border-bottom:1.5pt solid #0c213b;
+  }
+  .product-detail::after {
+    content:"此页为德尔隆官网资料摘录，供选型参考，不替代厂家 TDS、SDS 或批次 COA。";
+    display:block;
+    margin-top:5mm;
+    border-top:.6pt solid #97abba;
+    padding-top:3mm;
+    font-size:9pt;
+  }
+  .product-detail .pd-hero h1 {font-size:20pt!important;line-height:1.3!important;margin:1mm 0 0!important}
+  .product-detail :is(#material-spec,#sources h2) {font-size:12pt!important;margin:5mm 0 2mm!important}
+  .product-detail :is(p,.pd-note,li,.pd-link,.pd-kind) {
+    font-size:9.5pt!important;
+    line-height:1.5!important;
+    margin:1mm 0!important;
+    padding:0!important;
+    max-width:none!important;
+    color:#263c50!important;
+  }
+  .product-detail .material-table {
+    width:100%!important;
+    min-width:0!important;
+    border-collapse:collapse!important;
+    display:table!important;
+  }
+  .product-detail .material-table :is(th,td) {
+    font-size:10pt!important;
+    line-height:1.45!important;
+    color:#0c213b!important;
+    padding:2mm 2.4mm!important;
+    white-space:normal!important;
+    border:.5pt solid #acbdca!important;
+    background:transparent!important;
+    position:static!important;
+  }
+  .product-detail .material-table thead th {font-weight:650}
+  .product-detail :is(tr,li) {break-inside:avoid}
+  .product-detail #sources .pd-list li {margin-top:2mm!important}
+  .product-detail #sources .pd-link::after {content:none}
+}

@@ -1,0 +1,83 @@
+/* Photographs cropped directly from Delong footage. Preserve the original printing. */
+img[src*="/dl-bag-"]{filter:url(#pack-clarity) contrast(1.085) brightness(1.018) saturate(.975)}
+img[src$="/dl-bag-hnp-11.jpg"]{rotate:180deg;filter:url(#pack-clarity) contrast(1.14) saturate(.97)}
+img[src$="/dl-bag-hi-wax-1105a.jpg"]{filter:url(#pack-clarity) contrast(1.17) saturate(.92)}
+img[src$="/dl-bag-hi-wax-405mp.jpg"]{filter:url(#pack-clarity) brightness(1.09) contrast(1.07)}
+main .stock-view img[src*="/dl-bag-"],main.catalog .grade-link .stock-view img[src*="/dl-bag-"]{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  transform:none;transform-origin:50% 50%;max-width:none
+}
+main .stock-view[data-material="hi-wax-405mp"] img[src*="/dl-bag-"]{object-position:63% 50%}
+#material-preview .material-photo.pack-result{display:grid;place-items:center;position:relative;background:#edf2f4}
+#material-preview .material-photo.pack-result img[src*="/dl-bag-"]{
+  position:static;width:auto;max-width:100%;height:auto;max-height:100%;
+  object-fit:contain;transform:none;aspect-ratio:auto;transition:none
+}
+main.product-detail .pd-visual [hidden]{display:none!important}
+main.product-detail .pd-mast .pd-hero .pd-visual .bag-front{aspect-ratio:714/422;max-width:571px;margin-inline:auto}
+main.product-detail .pd-mast .pd-hero .pd-visual .bag-front:has(img[src$="hnp-11.jpg"]){aspect-ratio:571/367}
+main.product-detail .pd-mast .pd-visual .bag-front img{object-fit:contain}
+main.product-detail .pd-visual:has(.bag-front) .photo-controls[data-ready]{gap:clamp(9px,1.3vw,20px)}
+main.product-detail .pd-hero .series-visual:is(.pack-list,.bag-pair){width:100%;min-width:0;max-width:560px;align-self:center}
+main.product-detail .pd-hero .bag-pair .plate{aspect-ratio:2.45}
+main.product-detail .pd-hero .bag-pair .plate img{height:100%;width:100%}
+main:is(.product-detail,.brief) .bag-row{display:grid;grid-template-columns:clamp(128px,43%,194px) 1fr auto;align-items:center;
+  gap:clamp(12px,2vw,30px);padding:13px 2px 13px 0;border-bottom:1px solid var(--line);color:var(--ink,#0d2437);
+  text-decoration:none;background:transparent;line-height:1.4}
+main.product-detail .bag-pair .bag-row{margin-top:14px;border-top:1px solid var(--line)}
+.bag-print{display:block;overflow:hidden;aspect-ratio:1.85;background:#f4f5f6}
+main:is(.product-detail,.brief) .bag-row .bag-print img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+main:is(.product-detail,.brief) .bag-row .bag-print img[src$="4202e.jpg"]{object-position:50% 0}
+main:is(.product-detail,.brief) .bag-row .bag-print img[src$="405mp.jpg"]{object-position:72% 100%}
+.bag-id{display:grid;gap:6px}
+.bag-id strong{font-size:20px;font-weight:540;letter-spacing:.01em;color:#0b263d}
+.bag-id span,.pack-head span{color:#506476;font-size:13px;font-weight:400}
+.bag-row svg{color:var(--link-ink,#005b88)}
+.bag-row:hover .bag-id span,.bag-row:focus-visible .bag-id span{text-decoration:underline;text-underline-offset:4px;color:var(--link-ink)}
+.pack-head,.bag-extra{display:flex;align-items:center;gap:20px;line-height:1.4}
+.pack-head{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px}
+.pack-head strong{font-size:16px;font-weight:550}
+#packaging{scroll-margin-top:100px}
+main:is(.product-detail,.brief) .bag-extra a{display:flex;align-items:center;gap:9px;margin-top:15px;font-size:13px;color:var(--link-ink);text-decoration:none}
+main:is(.product-detail,.brief) .bag-extra img{width:39px;height:32px;object-fit:cover}
+main:is(.product-detail,.brief) .bag-extra a:hover{text-decoration:underline}
+main.product-detail .pack-back{white-space:nowrap;font-size:14px}
+.photo-view:has(img[src*="/dl-bag-"]){width:min(92vw,790px);max-width:92vw}
+.photo-view:has(img[src*="/dl-bag-"]) .zoom-body{height:auto;min-height:min(35vh,270px);max-height:70dvh;padding:18px;align-items:center;justify-content:center}
+.photo-view .zoom-body:not(.actual) img[src*="/dl-bag-"]{display:block;max-width:100%;max-height:64dvh;height:auto;width:auto;object-fit:contain;cursor:default}
+.photo-view:has(img[src*="/dl-bag-"]) .photo-scale{display:none}
+.photo-view:has(img[src*="/dl-bag-hi-wax-"]){width:min(92vw,514px)}
+@media(max-width:620px){
+  main:is(.product-detail,.brief) .bag-row{grid-template-columns:44% 1fr 17px;gap:14px;padding:11px 0}
+  .bag-id strong{font-size:17px}
+  .bag-id span,.pack-head span{font-size:12px}
+  .pack-head,.bag-extra{gap:12px}
+  .pack-head strong{font-size:15px}
+  .photo-view:has(img[src*="/dl-bag-"]) .zoom-body{min-height:0;padding:10px}
+  main.product-detail .pd-visual:has(.bag-front) .photo-controls[data-ready]{gap:10px}
+}
+@media(max-width:360px){
+  main.product-detail .pd-visual:has(.bag-front) .photo-controls button{font-size:11px}
+  .pack-head span{display:none}
+}
+
+main.brief aside .brief-bag a.photo-link img {width:100%;max-width:100%;height:auto;object-fit:contain}
+main.brief .brief-packs {margin:0 0 27px}
+main.brief aside .brief-packs a.bag-row {gap:14px;grid-template-columns:42% 1fr 17px}
+main.brief .brief-packs .bag-id strong {font-size:17px}
+main.brief .brief-packs .pack-head strong {font-size:15px}
+main.brief .brief-packs .pack-head span {display:none}
+main.brief .brief-packs .bag-id span {font-size:12px}
+main.brief .brief-packs .bag-extra {gap:12px}
+main.brief .brief-packs .bag-extra a {font-size:12px}
+@media print{img[src*="/dl-bag-"] {filter:none}}
+
+/* Centre the printed 405MP code in thumbnails only. The viewer retains the whole frame. */
+main.catalog .grade-link .stock-view[data-material="hi-wax-405mp"] img[src$="405mp.jpg"],
+main:is(.product-detail,.brief) .bag-row .bag-print img[src$="405mp.jpg"] {
+  object-position:72% 100%;transform-origin:77% 96%;transform:scale(1.8)
+}
+main:is(.product-detail,.brief) .bag-row .bag-print:has(img[src$="1105a.jpg"]) {
+  width:min(100%, 210px);margin-inline:auto
+}
+#order-selection img[src$="405mp.jpg"]{object-position:76% 100%}

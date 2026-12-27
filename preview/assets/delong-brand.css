@@ -1,0 +1,39 @@
+/* The supplied 2400 x 1200 artwork remains intact. Position the lettering
+   and symbol together in the middle of the navigation and footer. */
+:root{--dl-bg:#050c1c;--dl-ice:#48e3ed;--dl-cloud:#edf5ff}
+html header.mast,html body>header,html body>footer,html footer.foot{background:var(--dl-bg);border-color:#233044}
+a.dl-official{position:relative;display:block;flex:0 0 auto;width:clamp(145px,11.4vw,173px);aspect-ratio:1768/476;overflow:hidden;margin:0;padding:0;line-height:1}
+a.dl-official img{position:absolute;top:50%;left:50%;width:135.746606%;height:auto;max-width:none;max-height:none;display:block;transform:translate(-50%,-50%);object-fit:fill}
+.foot-grid a.dl-official{margin:0 0 15px}
+header.mast .tools,header>.cont>.actions,header .top .menu{color:#fff}
+.mast-row .tools .ask,header .top .action,header>.cont .navask{border:1px solid #536a80;color:white;background:transparent}
+.mast-row .tools .ask svg,header .top .action svg,header>.cont .navask svg{color:var(--dl-ice)}
+header button:is(#find,#menu,.menu,.search-open,.nav-open):hover,footer a:hover{color:var(--dl-ice)}
+.mast-row .tools .ask:hover,header .top .action:hover,header>.cont .navask:hover{background:#123456;border-color:#36cedb}
+@media(min-width:1061px){
+ .mast #site-nav>.nav-item>a{color:var(--dl-cloud)}
+ .mast #site-nav>.nav-item>a svg{color:#9cbbd3}
+ .mast #site-nav>.nav-item>a:is(:hover,[aria-current]){color:var(--dl-ice)}
+ .mast #site-nav>.nav-item>a[aria-current]:after{background:var(--dl-ice)}
+}
+@media(min-width:1071px){
+ header>.cont>nav a{color:var(--dl-cloud)}
+ header>.cont>nav a:hover{color:var(--dl-ice)}
+}
+@media(min-width:961px){
+ header .top nav a{color:var(--dl-cloud)}
+ header .top nav a[aria-current]::after{background:var(--dl-ice)}
+ header .top nav a:is([aria-current],:hover){color:var(--dl-ice)}
+}
+@media(max-width:740px){
+ header a.dl-official{width:clamp(111px,32vw,137px)}
+}
+@media(max-width:359px){
+ header a.dl-official{width:101px}
+}
+@media(max-width:740px){
+ header a.dl-official{width:clamp(111px,32vw,137px)}
+}
+@media(max-width:359px){
+ header a.dl-official{width:101px}
+}

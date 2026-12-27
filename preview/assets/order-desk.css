@@ -1,0 +1,127 @@
+/* The inquiry route shares the site navigation and uses one continuous, editable form. */
+main.order-desk {
+  --order-ink:#17191c;
+  --order-gray:#555b64;
+  --order-blue:#0066cc;
+  --order-rule:#dfe2e6;
+  margin-inline:auto;
+  display:grid;align-items:start;
+  grid-template-columns:minmax(250px,.78fr) minmax(0,1.38fr);
+  grid-template-rows:min-content 1fr;
+  column-gap:clamp(36px,7vw,106px);row-gap:26px;
+  max-width:1160px;
+  color:var(--order-ink);
+  padding-block:clamp(42px,5vw,76px) clamp(52px,7vw,100px);
+}
+main.order-desk .contact-intro{position:static;min-width:0;grid-column:1;grid-row:1}
+main.order-desk .order-direct{grid-column:1;grid-row:2;min-width:0}
+main.order-desk .contact-fields {
+  grid-column:2;grid-row:1/3;
+  background:transparent;padding:0;margin:0;width:100%;min-width:0;
+}
+main.order-desk h1 {font-size:clamp(28px,2.6vw,38px);font-weight:580;letter-spacing:-.02em;line-height:1.32;color:var(--order-ink)}
+main.order-desk .contact-intro>p{color:var(--order-gray);line-height:1.82;font-size:15px;max-width:23em;margin-top:14px}
+main.order-desk .direct{padding:22px 0;margin:0 0 16px;gap:6px 14px;border-color:var(--order-rule);display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start}
+main.order-desk .direct p{width:100%;font-size:14px;color:var(--order-gray)}
+main.order-desk .direct .tel{color:var(--order-ink);margin:0 auto 0 0;font-weight:520;font-size:clamp(18px,1.65vw,23px);letter-spacing:.005em;white-space:nowrap}
+main.order-desk .text-link{font-weight:450;font-size:14px;color:var(--order-blue);min-height:34px}
+main.order-desk .contact-intro #context{margin-top:18px;color:#1c4679;font-size:14px}
+#order-selection{display:grid;gap:13px;margin-top:24px}
+#order-selection>div{display:flex;align-items:center;gap:14px;overflow-wrap:anywhere}
+#order-selection img{flex:none;width:100px;height:66px;object-fit:cover;border-radius:8px;background:#f5f6f8}
+#order-selection img[src$="hnp-11.jpg"]{transform:rotate(180deg)}
+#order-selection img[src$="405mp.jpg"]{object-position:72% 50%}
+#order-selection strong{display:block;color:var(--order-ink);font-size:16px;line-height:1.5;font-weight:540}
+#order-selection span{display:block;color:var(--order-gray);font-size:13px;margin-top:3px;line-height:1.5}
+main.order-desk #quote-form .form-heading{display:flex;align-items:center;justify-content:space-between;padding:0 0 14px;border-bottom:1px solid var(--order-rule);margin:0 0 19px;gap:12px}
+main.order-desk #quote-form .form-heading span{font-size:13px;color:var(--order-gray)}
+main.order-desk .contact-fields h2{font-size:21px;color:var(--order-ink);font-weight:550;margin:0;letter-spacing:0;line-height:1.5}
+main.order-desk .contact-fields>h2{margin-bottom:14px}
+main.order-desk #open-local p {color:var(--order-gray);margin-bottom:24px}
+main.order-desk #quote-form .two{display:grid;gap:14px 18px;grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+main.order-desk #quote-form .logistics{margin-top:15px}
+main.order-desk #quote-form .by-grade{grid-template-columns:minmax(0,1fr)}
+main.order-desk #quote-form label{font-size:14px;font-weight:480;line-height:1.55;color:var(--order-ink);min-width:0}
+main.order-desk #quote-form :is(input:not([type=checkbox]),textarea,select) {
+  min-height:46px;line-height:1.45;font-size:15px;
+  padding:10px 13px;border-radius:10px;box-shadow:none;
+  margin:7px 0 0;border:1px solid #b9bec6;background-color:white;
+  color:var(--order-ink);letter-spacing:0;font-weight:400;min-width:0;width:100%;
+  scroll-margin-top:120px;
+}
+main.order-desk #quote-form select{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+main.order-desk #quote-form textarea{display:block;resize:vertical;min-height:85px}
+main.order-desk #quote-form :is(input,textarea)::placeholder{color:#6b7179;opacity:1}
+main.order-desk #quote-form :is(input,textarea,select):focus-visible {outline:2px solid var(--order-blue);outline-offset:1px}
+main.order-desk #quote-form details{padding:0;border-block:1px solid var(--order-rule);margin:19px 0}
+main.order-desk #quote-form summary {display:flex;align-items:center;gap:10px;min-height:49px;padding-block:8px;font-size:14px;font-weight:480;color:var(--order-ink);cursor:pointer}
+main.order-desk #quote-form summary>span{margin-left:auto;color:var(--order-gray);font-weight:400;font-size:13px}
+main.order-desk #quote-form summary::after{color:var(--order-blue);font-size:20px;line-height:1}
+main.order-desk #quote-form #file-count[data-picked]{color:var(--order-blue)}
+main.order-desk #quote-form fieldset{display:flex;flex-wrap:wrap;gap:5px 18px;margin:0 0 7px;border:0;padding:0;min-width:0}
+main.order-desk #quote-form fieldset label{display:inline-flex;gap:7px;align-items:center;min-height:36px;font-weight:400}
+main.order-desk #quote-form fieldset input{width:17px;height:17px;margin:0;accent-color:var(--order-blue)}
+main.order-desk #quote-form .order-tip{font-size:13px;line-height:1.65;color:var(--order-gray);padding:0 0 16px}
+main.order-desk #quote-form #order-options .two{margin:5px 0 20px}
+main.order-desk #quote-form #order-options{margin-bottom:30px}
+main.order-desk #quote-form .per-grade{margin-top:16px;padding:14px 16px 16px;border:0;border-radius:10px;background:#f5f6f8}
+main.order-desk #quote-form .per-grade p{font-size:13px;line-height:1.5;color:var(--order-gray);margin:0 0 7px}
+main.order-desk #quote-form .per-grade label{display:grid;grid-template-columns:1fr minmax(115px,42%);align-items:center;gap:10px;overflow-wrap:anywhere}
+main.order-desk #quote-form .per-grade label+label{margin-top:7px}
+main.order-desk #quote-form .per-grade input{margin-top:0}
+main.order-desk #quote-form .hint{font-size:13px;line-height:1.6;color:var(--order-gray);margin:15px 0 17px}
+main.order-desk #quote-form .hint a{color:var(--order-blue);margin-left:6px}
+main.order-desk .actions {display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:0}
+main.order-desk .contact-fields .btn,
+main.order-desk #quote-form .actions #post-order {
+  background:var(--order-blue);color:#fff;border:0;border-radius:24px;
+  min-width:145px;min-height:46px;padding:10px 25px;font-weight:500;font-size:15px;line-height:1.5;
+}
+main.order-desk #quote-form .actions #post-order:hover:not(:disabled), main.order-desk .contact-fields .btn:hover{background:#0054ad}
+main.order-desk #quote-form [aria-invalid="true"]{border-color:#b32c24!important}
+main.order-desk #quote-form .order-error{display:block;font-size:13px;line-height:1.55;margin-top:6px;color:#ac211b;font-weight:420}
+main.order-desk #order-status:empty{display:none}
+main.order-desk #order-status:not(:empty){font-size:14px;line-height:1.65;scroll-margin-block:120px 40px}
+main.order-desk #order-status.problem{color:#a3271e}
+main.order-desk .order-receipt {background:#f5f6f8;border-radius:16px;padding:clamp(24px,3vw,40px);overflow-wrap:anywhere}
+main.order-desk .order-receipt>svg{color:var(--order-blue);display:block;margin-bottom:17px}
+main.order-desk .order-receipt #receipt-title {font-size:24px;margin:0 0 8px;outline:0}
+main.order-desk .order-receipt p {font-size:15px;line-height:1.7;color:var(--order-gray)}
+main.order-desk .order-receipt .actions{margin-top:22px}
+main.order-desk .receipt-line{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin-bottom:4px}
+main.order-desk #receipt-id{font-weight:550;color:#182331;font-variant-numeric:tabular-nums;user-select:all}
+main.order-desk #copy-receipt{border:0;background:none;color:var(--order-blue);padding:7px 0;min-height:36px;font:inherit;font-size:14px;cursor:pointer}
+main.order-desk #copy-receipt:hover{text-decoration:underline}
+main.order-desk #quote-form {padding:0}
+main.order-desk .contact-intro {padding-top:0}
+main.order-desk #quote-form #order-options .logistics {margin:5px 0 14px}
+main.order-desk #quote-form details summary>span {white-space:nowrap}
+@media(min-width:871px) and (max-height:950px){
+ main.order-desk {padding-top:46px}
+ main.order-desk #quote-form details {margin-block:15px}
+ main.order-desk #quote-form #order-options {margin-bottom:21px}
+ main.order-desk #quote-form .form-heading {margin-bottom:16px;padding-bottom:11px}
+ main.order-desk #quote-form .hint {margin:12px 0 14px}
+}
+@media(max-width:870px){
+ main.order-desk {grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:28px;max-width:650px;padding-block:29px 55px}
+ main.order-desk .contact-fields {grid-column:1;grid-row:2}
+ main.order-desk .order-direct {grid-column:1;grid-row:3}
+ main.order-desk .contact-intro>p{font-size:14px;margin-top:8px;max-width:36em}
+ main.order-desk .contact-intro #context{margin-top:10px}
+ main.order-desk .contact-fields h2{font-size:19px}
+ #order-selection{gap:9px;margin-top:15px}
+ #order-selection img{width:80px;height:52px}
+ main.order-desk #quote-form :is(input:not([type=checkbox]),textarea,select) {font-size:16px}
+ main.order-desk #quote-form fieldset label{min-height:42px}
+}
+@media(max-width:580px){
+ main.order-desk #quote-form .two{grid-template-columns:minmax(0,1fr);gap:13px}
+ main.order-desk #quote-form .logistics:not(.by-grade){grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ main.order-desk #quote-form .form-heading{padding-bottom:11px;margin-bottom:14px}
+ main.order-desk #quote-form .actions #post-order{width:100%}
+ main.order-desk #quote-form details{margin-block:16px}
+ main.order-desk #quote-form #order-options{margin-bottom:23px}
+ main.order-desk #quote-form .per-grade label{font-size:13px}
+ main.order-desk #quote-form .per-grade{padding-inline:12px}
+}
